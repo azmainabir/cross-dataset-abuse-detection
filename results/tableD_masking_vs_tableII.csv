@@ -1,0 +1,5 @@
+train_on,TableII_BERTweet,masking_run_BERTweet,difference
+Cyberbullying,85.2,85.2,0.0
+HateXplain,80.3,80.4,0.1
+Davidson,94.9,94.9,0.0
+HatEval,53.4,54.8,1.4

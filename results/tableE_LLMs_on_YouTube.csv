@@ -1,0 +1,3 @@
+model,macro_f1,ci95_low,ci95_high,predicted_bullying_rate
+qwen_0shot,59.8,55.2,64.4,0.193
+olmo_0shot,57.7,53.1,62.3,0.165

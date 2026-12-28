@@ -1,0 +1,8 @@
+overlap,posts removed,model / direction,macro_F1_all,macro_F1_after_removal,change
+D1 test posts matching a D1 train/val post,"270 of 8,902",LR D1→D1,80.37,80.79,0.42
+D1 test posts matching a D1 train/val post,"270 of 8,902",BERTweet D1→D1,85.17,85.39,0.22
+D1 test posts also in Davidson (any split),35,LR D3→D1,46.65,46.53,-0.12
+D1 test posts also in Davidson (any split),35,BERTweet D3→D1,43.14,42.98,-0.16
+Davidson test posts also in D1 (any split),42,LR D1→D3,69.02,68.97,-0.05
+Davidson test posts also in D1 (any split),42,BERTweet D1→D3,72.66,72.68,0.02
+YouTube test docs matching a YouTube train/val doc,1 of 693,LR YT→YT,62.08,62.08,0.0

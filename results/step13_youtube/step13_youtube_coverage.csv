@@ -1,0 +1,5 @@
+dataset,class,n,profanity_%,identity_%,median_words
+Cyberbullying,normal,1285,9.9,13.1,13
+Cyberbullying,bullying,7617,39.5,59.8,23
+YouTube,normal,610,57.5,59.7,131
+YouTube,bullying,83,80.7,80.7,192
