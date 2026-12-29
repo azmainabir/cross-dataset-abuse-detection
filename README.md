@@ -19,12 +19,12 @@ D1, D3 and D5 use a stratified 70/10/20 split with seed 42 (see `code/step1_ml.p
 ## Contents
 
 - `word_lists/masking_word_lists.txt` — the 89 profanity terms and 100 identity terms used in the masking test (whole-word match, case-insensitive, optional s/es/ed/ing).
-- `code/` — scripts for each step: classical models (`step1_ml.py`), CNN/BiLSTM (`step2_dl.py`), transformers (`step3_transformers.py`), zero-shot LLMs (`step6_llm.py`, `step9_llm_robust.py`), masking test (`step8_masking.py`), significance tests (`step10_significance.py`), the second cyberbullying dataset (`step13_*`), and the extra analyses and table scripts used for the paper (`extra_analyses/`, `revision_tables.py`). GPU steps were run on Kaggle (T4); paths starting with `/kaggle/` or `data/` must be changed to your own copies of the data.
+- `code/` — scripts for each step: classical models (`step1_ml.py`), CNN/BiLSTM (`step2_dl.py`), transformers (`step3_transformers.py`), zero-shot LLMs (`step6_llm.py`, `step9_llm_robust.py`), masking test (`step8_masking.py`), the second cyberbullying dataset (`step13_*`), and the extra analyses and table scripts used for the paper (`extra_analyses/`, `revision_tables.py`). GPU steps were run on Kaggle (T4); paths starting with `/kaggle/` or `data/` must be changed to your own copies of the data.
 - `results/` — result tables (CSV) and the saved test-set predictions (`preds/*.npy`) behind every table and figure in the paper.
 
 ## Main results (macro-F1, %)
 
 - Every trained model loses 21–26 points on datasets it was not trained on.
-- Transfer between cyberbullying and hate speech is asymmetric, and its direction follows how much profanity each dataset's abusive class contains (Twitter D1 → hate 47–55 vs. hate → D1 36–43; YouTube D5 → hate 32–33 vs. hate → D5 49–51).
-- Hiding profanity lowers in-domain BERTweet macro-F1 by 19.0 points, against 0.4 for random words.
-- Zero-shot Qwen2.5-7B and OLMo-2-7B beat every merged trained model on unseen data by 6 to 13 points.
+- Transfer between cyberbullying and hate speech depends on the dataset: Twitter D1 → hate 47–55 vs. hate → D1 36–43 macro-F1, a gap that largely disappears in balanced accuracy (class balance); YouTube D5 → hate 32–33 vs. hate → D5 49–51, a gap that remains in balanced accuracy.
+- Hiding profanity lowers in-domain BERTweet macro-F1 by 19.0 points, against 0.3 for random words.
+- Zero-shot Qwen2.5-7B and OLMo-2-7B beat every merged trained model on unseen data by 6 to 13 points on average.
