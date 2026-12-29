@@ -2,7 +2,7 @@
 
 Code, word lists and results for the paper
 
-> A. T. Abir, Md. T. Chowdhury, et al., A. C. Chhoton. "Cross-Dataset Generalization of Cyberbullying and Hate Speech Detection: A Comparative Evaluation of Machine Learning, Deep Learning, and LLM." ICEEICT 2027, MIST, Dhaka, Bangladesh.
+> Md. T. Chowdhury, A. T. Abir, H. T. Surovi, and A. C. Chhoton. "Cross-Dataset Generalization of Cyberbullying and Hate Speech Detection: A Comparative Evaluation of Machine Learning, Deep Learning, and LLM." ICEEICT 2027, MIST, Dhaka, Bangladesh.
 
 ## Datasets (not redistributed here; download from the original sources)
 
